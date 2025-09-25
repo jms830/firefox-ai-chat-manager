@@ -1,0 +1,9 @@
+{
+  "name": "com.obsidian.ai_chat_manager",
+  "description": "Native messaging host for AI Chat Manager - Obsidian vault writer",
+  "path": "/usr/local/bin/obsidian_writer.py",
+  "type": "stdio",
+  "allowed_extensions": [
+    "ai-chat-manager@obsidian"
+  ]
+}
