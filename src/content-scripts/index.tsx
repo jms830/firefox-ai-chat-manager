@@ -104,8 +104,8 @@ const FloatingActionButton: React.FC<{ platform: string }> = ({ platform }) => {
   
   return (
     <>
-      {toast && <Toast message={toast.message} type={toast.type} />
-    <div style={{
+      {toast && <Toast message={toast.message} type={toast.type} />}
+      <div style={{
       position: 'fixed',
       bottom: '20px',
       right: '20px',
@@ -140,6 +140,7 @@ const FloatingActionButton: React.FC<{ platform: string }> = ({ platform }) => {
         </div>
       )}
     </div>
+    </>
   );
 };
 
